@@ -3,6 +3,7 @@
 *.key
 *.pem
 *.log
+!docs/evidence/**/*.log
 __pycache__/
 *.py[cod]
 .venv/

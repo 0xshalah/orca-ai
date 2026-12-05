@@ -1,5 +1,7 @@
 # Orca AI
 
+Repo: <https://github.com/0xshalah/orca-ai> (private)
+
 Workspace bersama untuk membangun **Orca AI** dengan banyak worker AI.
 
 Repo ini bukan sekadar kode aplikasi. Repo ini adalah **sumber konteks tunggal**: tujuan, arsitektur, aturan worker, task graph, dan gate verifikasi. Setiap worker — Hermes, Codex, Claude Code, opencode, atau agent lain — membaca konteks yang sama sebelum menyentuh kode.
@@ -15,6 +17,8 @@ Fase 0: scaffold. Yang sudah ada:
 - CI dasar dan unit test.
 
 Yang belum ada: orchestrator runtime, adapter worker, artifact store, dashboard. Itu tugas fase berikutnya.
+
+Verifikasi lokal adalah sumber kebenaran: `python -m unittest discover -s tests -v` dan `python -m orca_ai doctor`. Workflow GitHub Actions disertakan, tetapi Actions pada akun ini mungkin nonaktif; jangan menganggap CI sebagai bukti tanpa melihat run-nya.
 
 ## Quick start
 
@@ -55,6 +59,7 @@ GOLDEN-PROMPT.md          brief self-contained untuk builder pertama
 docs/
   CONTEXT.md              konteks, aktor, asumsi, batasan
   GOALS.md                north star, P0/P1/P2, metrik, non-goals
+  COMMANDS.md             cheat sheet semua perintah
   ARCHITECTURE.md         komponen, data model, lifecycle
   WORKERS.md              peran, kontrak, worktree, report
   ROADMAP.md              fase dan exit criteria
