@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "orca-ai"
+version = "0.1.0"
+description = "Multi-worker AI workspace with durable context, task graph, and verification gates."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "0xshalah" }]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+orca = "orca_ai.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["orca_ai*"]
